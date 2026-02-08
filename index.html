@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Valentine 💕</title>
+
+<style>
+body{
+  margin:0;
+  font-family:'Comic Sans MS', cursive;
+  background:#ffd6e8;
+  overflow:hidden;
+}
+
+/* BACKGROUND FLOATING HEARTS */
+.bg-hearts{
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+}
+
+.bg-heart{
+  position:absolute;
+  font-size:24px;
+  animation:floatUp linear infinite;
+  opacity:0.9;
+}
+
+@keyframes floatUp{
+  from{transform:translateY(100vh);}
+  to{transform:translateY(-30vh);}
+}
+
+/* MAIN CONTAINER */
+.container{
+  position:relative;
+  z-index:2;
+  width:90%;
+  max-width:420px;
+  height:560px;
+  background:#fff0f6;
+  border-radius:22px;
+  padding:16px;
+  margin:auto;
+  margin-top:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.18);
+  text-align:center;
+  overflow:hidden;
+}
+
+.hidden{display:none;}
+
+h2{color:#ff4f9a;}
+p{color:#444; line-height:1.6; font-size:14px;}
+
+button{
+  background:#ff85b3;
+  border:none;
+  color:white;
+  padding:9px 18px;
+  border-radius:20px;
+  margin:6px;
+  cursor:pointer;
+  font-size:14px;
+}
+button:hover{background:#ff5f9e;}
+
+/* F1 CAR */
+#car{
+  position:absolute;
+  top:8px;
+  left:0;
+  font-size:28px;
+  transition:left 0.6s ease;
+}
+
+/* PROGRESS DOTS */
+#progress{
+  margin-top:40px;
+  font-size:18px;
+  letter-spacing:4px;
+}
+
+/* QUESTION BOX */
+.quizBox{
+  margin:14px auto;
+  padding:14px;
+  width:85%;
+  background:#ffe1ee;
+  border-radius:18px;
+  position:relative;
+  overflow:hidden;
+}
+
+/* HEARTS INSIDE QUESTION BOX */
+.quizBox::before{
+  content:"💖 💕 💗 💘 🌸 🫶";
+  position:absolute;
+  inset:0;
+  font-size:30px;
+  opacity:0.15;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  pointer-events:none;
+}
+
+#question{
+  font-size:16px;
+  margin-bottom:10px;
+  position:relative;
+}
+
+#options{
+  display:flex;
+  flex-direction:column;
+  width:100%;
+  position:relative;
+}
+
+.tryAgain{
+  color:#ff4f9a;
+  margin-top:8px;
+  font-size:13px;
+}
+
+/* BURST EFFECT */
+.effect{
+  position:absolute;
+  font-size:26px;
+  animation:burst 1.5s ease forwards;
+}
+
+@keyframes burst{
+  from{opacity:1; transform:scale(1);}
+  to{opacity:0; transform:scale(2) translateY(-60px);}
+}
+
+.dog{font-size:60px;}
+
+.noteBox{
+  max-height:330px;
+  overflow-y:auto;
+  background:#ffe6f0;
+  padding:16px;
+  border-radius:18px;
+  text-align:left;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg-hearts" id="bgHearts"></div>
+
+<div class="container">
+<div id="car">🏎️</div>
+
+<!-- INTRO -->
+<div id="intro">
+  <div class="dog">🐶</div>
+  <h2>Hey my cute little boy 💕</h2>
+  <p>I have a message for you</p>
+  <button onclick="startQuiz()">Open 💌</button>
+</div>
+
+<!-- QUIZ -->
+<div id="quiz" class="hidden">
+  <div id="progress">○○○○○</div>
+  <div class="quizBox">
+    <h2 id="question"></h2>
+    <div id="options"></div>
+    <div id="tryAgain" class="tryAgain hidden">Try again baby 💗</div>
+  </div>
+</div>
+
+<!-- NOTE ASK -->
+<div id="noteAsk" class="hidden">
+  <h2>Your cute little gf has written some notes for you 💕</h2>
+  <p>Would you like to read?</p>
+  <button onclick="showNote()">Yes</button>
+  <button onclick="showNote()">Yes, definitely</button>
+</div>
+
+<!-- NOTE -->
+<div id="note" class="hidden">
+<div class="noteBox">
+<p>
+I never imagined my life would turn out like this 🤍<br><br>
+If I had a time machine and could go back to the version of me who carried so many traumas—about love, affection, and being chosen—I would gently tell her this:<br><br>
+
+“One day, you’ll meet a wonderful boy.” 🌷<br>
+A boy who protects you, accepts all your flaws and mistakes, and loves you exactly as you are.<br>
+He will handle your mood swings, your anger, your silliness—and still choose you, every single time, with his whole heart ❤️<br><br>
+
+And you will love him just as deeply.<br>
+He will be handsome, feel like Mr. Perfect, a cute little baby at times, sometimes good, sometimes bad, sometimes naughty 😌<br>
+Not just a green flag—no, a whole green forest 🌿<br><br>
+
+You’ll fight sometimes… but at the end of the day, you’ll always choose each other 🤍<br>
+You’ll be the one who sees the little inner baby in him, and that will be what you love the most.<br>
+You won’t be able to imagine life without him.<br><br>
+
+In every situation—happiness, sorrow, anger—your eyes and your heart will always choose him.<br>
+His shoulder to lean on.<br>
+His hand to hold 🤝<br>
+He doesn’t even know how happy you feel just by holding his hand 🫶<br><br>
+
+You’ll feel this comfortable with him—after your father—like home 🏡<br>
+He’ll have the purest eyes, filled only with love for you.<br>
+So don’t lose hope, my little me. Cheer up 💫<br>
+He will choose you—even when you hit him, scold him, pinch him 😄<br>
+He will still choose you.<br><br>
+
+You’ll support each other and stand together at your lowest points.<br>
+It won’t just be love—it will be growing together 🌱<br><br>
+
+And I am your future self…<br>
+Deeply, peacefully, happily in love with him 💖<br>
+And today, I’m going to ask him one thing—<br><br>
+
+“Will you be my Valentine?” 💌<br><br>
+
+He will definitely say yes.<br>
+Because honestly… he has no other option 😉❤️
+</p>
+</div>
+
+<h2>Will you be my Valentine? 💘</h2>
+<button onclick="finalYes()">Yes my darling</button>
+<button onclick="finalYes()">Yes, always you darling</button>
+</div>
+
+<div id="finalMsg" class="hidden">
+<h2>YAYYY 💖</h2>
+<p>You are stuck with me forever 😘</p>
+</div>
+
+</div>
+
+<script>
+/* BACKGROUND HEARTS */
+const bg=document.getElementById("bgHearts");
+const emojis=["💖","💕","💗","💘","🌸","🫶"];
+for(let i=0;i<60;i++){
+  let h=document.createElement("div");
+  h.className="bg-heart";
+  h.innerText=emojis[Math.floor(Math.random()*emojis.length)];
+  h.style.left=Math.random()*100+"%";
+  h.style.animationDuration=6+Math.random()*8+"s";
+  h.style.animationDelay=Math.random()*6+"s";
+  bg.appendChild(h);
+}
+
+/* QUIZ DATA */
+let questions=[
+{q:"When is our anniversary?",o:["September 6","September 8","September 10"],a:"September 8"},
+{q:"What is the first thing you bought for me?",o:["Ice cream","Chocolate biscuit","Chocolates"],a:"Chocolate biscuit"},
+{q:"When did you first hold my hand?",o:["10/12/2024","11/12/2024","12/12/2024"],a:"11/12/2024"},
+{q:"When was our first kiss?",o:["15/12/2024","16/12/2024","17/12/2024"],a:"16/12/2024"},
+{q:"Our first date — just us — was on?",o:["01/08/2025","02/08/2025","03/08/2025"],a:"02/08/2025"}
+];
+
+let current=0,tries=0;
+
+function shuffle(arr){
+  for(let i=arr.length-1;i>0;i--){
+    let j=Math.floor(Math.random()*(i+1));
+    [arr[i],arr[j]]=[arr[j],arr[i]];
+  }
+}
+
+function startQuiz(){
+  intro.classList.add("hidden");
+  quiz.classList.remove("hidden");
+  loadQ();
+}
+
+function loadQ(){
+  tryAgain.classList.add("hidden");
+  question.innerText=questions[current].q;
+  progress.innerText="●".repeat(current)+"○".repeat(questions.length-current);
+  car.style.left=(current/questions.length)*80+"%";
+
+  let opts=[...questions[current].o];
+  shuffle(opts);
+
+  options.innerHTML="";
+  opts.forEach(opt=>{
+    let b=document.createElement("button");
+    b.innerText=opt;
+    b.onclick=()=>check(opt);
+    options.appendChild(b);
+  });
+}
+
+function burst(e){
+  for(let i=0;i<18;i++){
+    let d=document.createElement("div");
+    d.className="effect";
+    d.innerText=e;
+    d.style.left=45+Math.random()*10+"%";
+    d.style.top=55+Math.random()*10+"%";
+    document.querySelector(".container").appendChild(d);
+    setTimeout(()=>d.remove(),1500);
+  }
+}
+
+function check(ans){
+  if(ans===questions[current].a){
+    burst("💖");
+    tries=0;
+    current++;
+    current<questions.length?loadQ():(quiz.classList.add("hidden"),noteAsk.classList.remove("hidden"));
+  }else{
+    tries++;
+    burst("🥺");
+    tryAgain.classList.remove("hidden");
+    if(tries>=2){current=0;tries=0;loadQ();}
+  }
+}
+
+function showNote(){
+  noteAsk.classList.add("hidden");
+  note.classList.remove("hidden");
+}
+
+function finalYes(){
+  note.classList.add("hidden");
+  finalMsg.classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
